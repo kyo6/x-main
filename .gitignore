@@ -29,6 +29,7 @@ report.html
 lib
 es
 
+
 elasticsearch-*
 config/base.yaml
 /.vscode/
@@ -96,3 +97,5 @@ packages/x-markdown/src/plugins/version/token.json
 packages/x-markdown/src/version/version.ts
 
 packages/x-sdk/src/version/version.ts
+
+.cursorindexingignore
