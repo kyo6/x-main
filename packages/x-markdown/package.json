@@ -61,7 +61,7 @@
     "lodash.throttle": "^4.1.1",
     "marked": "^15.0.12",
     "mermaid": "^11.11.0",
-    "react-syntax-highlighter": "^15.6.1"
+    "react-syntax-highlighter": "^16.1.0"
   },
   "devDependencies": {
     "@types/dompurify": "^3.0.5",
